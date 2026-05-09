@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Tricky
 
 Proyecto final que despliega una página web en la que se puede jugar tricky
@@ -76,7 +75,4 @@ http://3.212.21.119/ (Tal vez cambie porque es la ip publica elástica de AWS)
 ## Construcción
 
 docker build -t tricky .
-=======
-# Telematica
-# Telematica
->>>>>>> 81ba2a814ac708512c325b7ecde0f1a0da24446e
+
